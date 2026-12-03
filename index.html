@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Puya Raimondii</title>
+    <link rel="stylesheet" href="index_puya_raimondii.css">
+</head>
+
+<body>
+
+    <div class="form">
+        <h1>Agregar huésped nuevo</h1>
+
+        <input type="text" id="dni"
+            placeholder="DNI del huésped">
+
+        <input type="text" id="nombre"
+            placeholder="Nombre">
+
+        <input type="text" id="apellido"
+            placeholder="Apellido">
+
+        <input type="text" id="fechas"
+            placeholder="Fechas de llegada y salida">
+
+        <button id="agregar">Agregar</button>
+    </div>
+
+    <h1>Huéspedes registrados</h1>
+
+    <div class="busqueda">
+
+        <input type="text" id="buscar"
+            placeholder="Buscar huésped por nombre">
+
+        <button id="limpiarBusqueda">
+            Limpiar búsqueda
+        </button>
+
+    </div>
+
+    <div class="lista">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>DNI</th>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Fechas</th>
+                </tr>
+            </thead>
+
+            <tbody id="listaHuespedes">
+            </tbody>
+
+        </table>
+
+        <p id="mensaje"></p>
+
+    </div>
+
+    <script src="index.js" type="module"></script>
+
+</body>
+</html>
